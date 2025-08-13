@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-container {
+    background-color: #A52A2A; 
+    color: white;
+    padding: 4rem;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+h1 {
+    font-size: 3.2rem;
+    margin-bottom: 3rem;
+}
+
+
+.form-field {
+    position: relative;
+    display: block;  
+    margin-bottom: 3.5rem;
+}
+
+.form-field input {
+    width: 100%;
+    background-color: transparent; 
+    border: none;               
+    border-bottom: 2px solid white;
+    padding: 10px 0;
+    font-size: 1.8rem;
+    color: white;
+    outline: none;
+}
+
+.form-field span {
+    position: absolute;
+    top: 10px;      
+    left: 0;
+    font-size: 1.8rem;
+    color: white;
+    pointer-events: none; 
+    transition: all 0.3s ease;
+}
+
+.buttonLogIn {
+    background-color: white;
+    margin-top: 2rem;
+    width: 90%;
+    height: 48px;
+    border-radius: 30px;
+    margin-bottom: 2rem;
+    border:none;
+    font-size: 1.8rem;
+}
+
+.field-email,
+.field-password {
+    background-repeat: no-repeat;
+    background-position: right center; 
+    background-size: 24px; 
+}
+
+.field-email {
+    background-image: url('../images/contact_mail_22dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png');
+}
+
+.field-password {
+    background-image: url('../images/password_22dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png');
+}
+
+.form-field input {
+    padding-right: 30px;
+}
+
+.login-container a {
+    color: white;
+    text-decoration: none;
+}

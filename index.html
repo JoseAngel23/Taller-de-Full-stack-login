@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Trabajo de Login de segunda y tercera semana</title>
+  </head>
+  <body>
+    <main>
+      <div class="login-container">
+        <h1>Iniciar Sesión</h1>
+        <form action="login" class="form">
+          <label for="email" class="form-field field-email">
+            <span><b>Email</b></span>
+            <input type="email" id="email" name="email" required />
+          </label>
+
+          <label for="password" class="form-field field-password">
+            <span><b>Contraseña</b></span>
+            <input type="password" id="password" name="password" required />
+          </label>
+
+          <div>
+            <input type="checkbox" id="remember" name="remember" />
+            <label for="remember">Recordar</label>
+            <a href="#">Olvidé la Contraseña</a>
+          </div>
+
+          <button type="submit" class="buttonLogIn">Acceder</button>
+        </form>
+        <div class="create-account">
+          <p>No tengo cuenta <a href="#"><b>Crear una</b></a></p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
